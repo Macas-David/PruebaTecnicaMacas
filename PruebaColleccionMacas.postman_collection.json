@@ -1,0 +1,290 @@
+{
+  "info": {
+    "_postman_id": "3b4e5869-5dd4-4b55-9feb-aea1ef55e81e",
+    "name": "PruebaColleccionMacas",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "51487730",
+    "_collection_link": "https://go.postman.co/collection/51487730-3b4e5869-5dd4-4b55-9feb-aea1ef55e81e?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Lista de peliculas",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5045/api/Cine",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5045",
+          "path": [
+            "api",
+            "Cine"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "CrearPelicula",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nombre\": \"Tron\",\r\n  \"duracion\": 120\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5045/api/Cine",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5045",
+          "path": [
+            "api",
+            "Cine"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ActualizarPeli",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"id_pelicula\": 8,\r\n  \"nombre\": \"Tron\",\r\n  \"duracion\": 160\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5045/api/Cine/8",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5045",
+          "path": [
+            "api",
+            "Cine",
+            "8"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "BorrarPeli",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5045/api/Cine/8",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5045",
+          "path": [
+            "api",
+            "Cine",
+            "8"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "BuscarPeliNombre",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5045/api/Cine/buscar?nombre=Tron",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5045",
+          "path": [
+            "api",
+            "Cine",
+            "buscar"
+          ],
+          "query": [
+            {
+              "key": "nombre",
+              "value": "Tron"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ValidarSalacine",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5045/api/Cine/validar-sala?nombreSala=Sala%201",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5045",
+          "path": [
+            "api",
+            "Cine",
+            "validar-sala"
+          ],
+          "query": [
+            {
+              "key": "nombreSala",
+              "value": "Sala%201"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Dashboard",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5045/api/Cine/dashboard",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5045",
+          "path": [
+            "api",
+            "Cine",
+            "dashboard"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ListSalas",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5045/api/Cine/salas",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5045",
+          "path": [
+            "api",
+            "Cine",
+            "salas"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "CrearSala",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nombre\": \"Sala IMAX 3\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5045/api/Cine/salas",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5045",
+          "path": [
+            "api",
+            "Cine",
+            "salas"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ActualizarSala",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nombre\": \"Sala 3D\"\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5045/api/Cine/salas/9",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5045",
+          "path": [
+            "api",
+            "Cine",
+            "salas",
+            "9"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "DeleteSala",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5045/api/Cine/salas/6",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5045",
+          "path": [
+            "api",
+            "Cine",
+            "salas",
+            "6"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\david\\source\\repos\\PruebaTecnicaMacas\\Backend\\BackMacas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0024DD0F-473A-4A71-838A-438DDCC99132}|Cine\\Cine.csproj|c:\\users\\david\\source\\repos\\pruebatecnicamacas\\backend\\backmacas\\cine\\services\\peliculaservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0024DD0F-473A-4A71-838A-438DDCC99132}|Cine\\Cine.csproj|solutionrelative:cine\\services\\peliculaservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0024DD0F-473A-4A71-838A-438DDCC99132}|Cine\\Cine.csproj|c:\\users\\david\\source\\repos\\pruebatecnicamacas\\backend\\backmacas\\cine\\controllers\\cinecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0024DD0F-473A-4A71-838A-438DDCC99132}|Cine\\Cine.csproj|solutionrelative:cine\\controllers\\cinecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0024DD0F-473A-4A71-838A-438DDCC99132}|Cine\\Cine.csproj|c:\\users\\david\\source\\repos\\pruebatecnicamacas\\backend\\backmacas\\cine\\repository\\pelicularep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0024DD0F-473A-4A71-838A-438DDCC99132}|Cine\\Cine.csproj|solutionrelative:cine\\repository\\pelicularep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0024DD0F-473A-4A71-838A-438DDCC99132}|Cine\\Cine.csproj|c:\\users\\david\\source\\repos\\pruebatecnicamacas\\backend\\backmacas\\cine\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0024DD0F-473A-4A71-838A-438DDCC99132}|Cine\\Cine.csproj|solutionrelative:cine\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0024DD0F-473A-4A71-838A-438DDCC99132}|Cine\\Cine.csproj|c:\\users\\david\\source\\repos\\pruebatecnicamacas\\backend\\backmacas\\cine\\services\\salacineservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0024DD0F-473A-4A71-838A-438DDCC99132}|Cine\\Cine.csproj|solutionrelative:cine\\services\\salacineservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0024DD0F-473A-4A71-838A-438DDCC99132}|Cine\\Cine.csproj|c:\\users\\david\\source\\repos\\pruebatecnicamacas\\backend\\backmacas\\cine\\repository\\salacinerep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0024DD0F-473A-4A71-838A-438DDCC99132}|Cine\\Cine.csproj|solutionrelative:cine\\repository\\salacinerep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0024DD0F-473A-4A71-838A-438DDCC99132}|Cine\\Cine.csproj|c:\\users\\david\\source\\repos\\pruebatecnicamacas\\backend\\backmacas\\cine\\services\\isalacineserv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0024DD0F-473A-4A71-838A-438DDCC99132}|Cine\\Cine.csproj|solutionrelative:cine\\services\\isalacineserv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0024DD0F-473A-4A71-838A-438DDCC99132}|Cine\\Cine.csproj|c:\\users\\david\\source\\repos\\pruebatecnicamacas\\backend\\backmacas\\cine\\repository\\ipelicularep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0024DD0F-473A-4A71-838A-438DDCC99132}|Cine\\Cine.csproj|solutionrelative:cine\\repository\\ipelicularep.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SalaCineRep.cs",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\PruebaTecnicaMacas\\Backend\\BackMacas\\Cine\\Repository\\SalaCineRep.cs",
+              "RelativeDocumentMoniker": "Cine\\Repository\\SalaCineRep.cs",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\PruebaTecnicaMacas\\Backend\\BackMacas\\Cine\\Repository\\SalaCineRep.cs",
+              "RelativeToolTip": "Cine\\Repository\\SalaCineRep.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAACEAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T19:42:02.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ISalaCineServ.cs",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\PruebaTecnicaMacas\\Backend\\BackMacas\\Cine\\Services\\ISalaCineServ.cs",
+              "RelativeDocumentMoniker": "Cine\\Services\\ISalaCineServ.cs",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\PruebaTecnicaMacas\\Backend\\BackMacas\\Cine\\Services\\ISalaCineServ.cs",
+              "RelativeToolTip": "Cine\\Services\\ISalaCineServ.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T19:40:43.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SalaCineServicio.cs",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\PruebaTecnicaMacas\\Backend\\BackMacas\\Cine\\Services\\SalaCineServicio.cs",
+              "RelativeDocumentMoniker": "Cine\\Services\\SalaCineServicio.cs",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\PruebaTecnicaMacas\\Backend\\BackMacas\\Cine\\Services\\SalaCineServicio.cs",
+              "RelativeToolTip": "Cine\\Services\\SalaCineServicio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T19:40:22.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PeliculaRep.cs",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\PruebaTecnicaMacas\\Backend\\BackMacas\\Cine\\Repository\\PeliculaRep.cs",
+              "RelativeDocumentMoniker": "Cine\\Repository\\PeliculaRep.cs",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\PruebaTecnicaMacas\\Backend\\BackMacas\\Cine\\Repository\\PeliculaRep.cs",
+              "RelativeToolTip": "Cine\\Repository\\PeliculaRep.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T19:35:29.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PeliculaServicio.cs",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\PruebaTecnicaMacas\\Backend\\BackMacas\\Cine\\Services\\PeliculaServicio.cs",
+              "RelativeDocumentMoniker": "Cine\\Services\\PeliculaServicio.cs",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\PruebaTecnicaMacas\\Backend\\BackMacas\\Cine\\Services\\PeliculaServicio.cs",
+              "RelativeToolTip": "Cine\\Services\\PeliculaServicio.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T19:33:24.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CineController.cs",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\PruebaTecnicaMacas\\Backend\\BackMacas\\Cine\\Controllers\\CineController.cs",
+              "RelativeDocumentMoniker": "Cine\\Controllers\\CineController.cs",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\PruebaTecnicaMacas\\Backend\\BackMacas\\Cine\\Controllers\\CineController.cs",
+              "RelativeToolTip": "Cine\\Controllers\\CineController.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAAAKIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T19:30:03.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\PruebaTecnicaMacas\\Backend\\BackMacas\\Cine\\Program.cs",
+              "RelativeDocumentMoniker": "Cine\\Program.cs",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\PruebaTecnicaMacas\\Backend\\BackMacas\\Cine\\Program.cs",
+              "RelativeToolTip": "Cine\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAACIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T19:06:34.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IPeliculaRep.cs",
+              "DocumentMoniker": "C:\\Users\\david\\source\\repos\\PruebaTecnicaMacas\\Backend\\BackMacas\\Cine\\Repository\\IPeliculaRep.cs",
+              "RelativeDocumentMoniker": "Cine\\Repository\\IPeliculaRep.cs",
+              "ToolTip": "C:\\Users\\david\\source\\repos\\PruebaTecnicaMacas\\Backend\\BackMacas\\Cine\\Repository\\IPeliculaRep.cs",
+              "RelativeToolTip": "Cine\\Repository\\IPeliculaRep.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T19:35:45.081Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

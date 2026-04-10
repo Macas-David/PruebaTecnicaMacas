@@ -1,0 +1,16 @@
+<h2>Iniciar sesion</h2>
+<form [formGroup]="form" (ngSubmit)="onLogin()">
+    <div>
+        <label>Usuario:</label>
+        <input type="text" formContrlName="user">
+
+    </div>
+
+    <div>
+        <label>Contraseña</label>
+        <input type="password" formContrlName="password">
+
+    </div>
+
+    <button type="submit">Iniciar sesion</button>
+</form>
