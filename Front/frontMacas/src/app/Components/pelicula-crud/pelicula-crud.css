@@ -1,0 +1,131 @@
+/* 🔹 CONTENEDOR GENERAL */
+.crud-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* 🔹 TITULO */
+h4 {
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+/* 🔹 CARD FORMULARIO */
+form {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  margin-top: 15px;
+}
+
+/* 🔹 INPUTS */
+.form-control {
+  border-radius: 8px;
+  border: 1px solid #dcdcdc;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 5px rgba(13, 110, 253, 0.3);
+}
+
+/* 🔹 INPUT GROUP (BUSCADOR) */
+.input-group {
+  margin-bottom: 15px;
+}
+
+.input-group .form-control {
+  border-radius: 0 8px 8px 0;
+}
+
+.input-group-text {
+  border-radius: 8px 0 0 8px;
+}
+
+/* 🔹 BOTÓN PRINCIPAL */
+.btn-primary {
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  transform: scale(1.05);
+}
+
+/* 🔹 TABLA */
+table {
+  margin-top: 30px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* HEADER */
+thead {
+  background-color: #0d6efd;
+  color: white;
+}
+
+thead th {
+  text-align: center;
+  font-weight: 500;
+}
+
+/* FILAS */
+tbody tr {
+  transition: 0.2s;
+}
+
+tbody tr:hover {
+  background-color: #f5f9ff;
+}
+
+/* CELDAS */
+td {
+  text-align: center;
+  vertical-align: middle;
+}
+
+/* 🔹 BOTONES ACCIONES */
+td button {
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+td button:hover {
+  transform: scale(1.1);
+}
+
+/* 🔹 BOTÓN EDITAR */
+.btn-primary.btn-lm {
+  background-color: #0d6efd;
+  border: none;
+}
+
+/* 🔹 BOTÓN ELIMINAR */
+.btn-danger {
+  background-color: #dc3545;
+  border: none;
+}
+
+/* 🔹 ESTADO */
+td:nth-child(3) {
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+/* 🔹 RESPONSIVE */
+@media (max-width: 768px) {
+  .crud-container {
+    padding: 10px;
+  }
+
+  table {
+    font-size: 14px;
+  }
+}

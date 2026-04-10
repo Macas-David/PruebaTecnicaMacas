@@ -20,16 +20,15 @@ export class Login {
   constructor(private fb:FormBuilder,private router:Router) {
    this.form = this.fb.group({
     user:['', Validators.required],
-    pass:['', Validators.required]
+    password:['', Validators.required]
    });
   }
 
-  onLogin(){
+  Login(){
     
     setTimeout(() => {
-      const { user, password} = this.Credenciales;
-
-      // Validación con credenciales por defecto
+      const { user, password} = this.form.value;
+      
       if (user === this.Credenciales.user && 
           password === this.Credenciales.password) {
         
